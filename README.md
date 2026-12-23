@@ -47,6 +47,7 @@ My Data Structures and Algorithms Journey
 | [0321-create-maximum-number](https://github.com/ujjwalbhardwaj192-ai/DSA/tree/master/0321-create-maximum-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/ujjwalbhardwaj192-ai/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/ujjwalbhardwaj192-ai/DSA/tree/master/0931-minimum-falling-path-sum) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/ujjwalbhardwaj192-ai/DSA/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1383-maximum-performance-of-a-team](https://github.com/ujjwalbhardwaj192-ai/DSA/tree/master/1383-maximum-performance-of-a-team) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/ujjwalbhardwaj192-ai/DSA/tree/master/1673-find-the-most-competitive-subsequence) |
 ## Backtracking
@@ -84,6 +85,7 @@ My Data Structures and Algorithms Journey
 | [0392-is-subsequence](https://github.com/ujjwalbhardwaj192-ai/DSA/tree/master/0392-is-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/ujjwalbhardwaj192-ai/DSA/tree/master/0746-min-cost-climbing-stairs) |
 | [0931-minimum-falling-path-sum](https://github.com/ujjwalbhardwaj192-ai/DSA/tree/master/0931-minimum-falling-path-sum) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/ujjwalbhardwaj192-ai/DSA/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Binary Search
 |  |
 | ------- |
@@ -142,6 +144,7 @@ My Data Structures and Algorithms Journey
 | [0063-unique-paths-ii](https://github.com/ujjwalbhardwaj192-ai/DSA/tree/master/0063-unique-paths-ii) |
 | [0079-word-search](https://github.com/ujjwalbhardwaj192-ai/DSA/tree/master/0079-word-search) |
 | [0931-minimum-falling-path-sum](https://github.com/ujjwalbhardwaj192-ai/DSA/tree/master/0931-minimum-falling-path-sum) |
+| [1277-count-square-submatrices-with-all-ones](https://github.com/ujjwalbhardwaj192-ai/DSA/tree/master/1277-count-square-submatrices-with-all-ones) |
 ## Algorithm X
 |  |
 | ------- |
